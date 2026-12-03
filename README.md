@@ -26,11 +26,23 @@
 
 **Networking & data:** Dio · Retrofit · json_serializable · Secure Storage · SharedPreferences
 
-**Platform features:** Biometric auth & PIN lock · Push notifications (FCM) · Camera & QR scanning · Geolocation · WebView · Deep links
+**Platform features:** Biometric auth & PIN lock · Push notifications (FCM) · Camera & QR scanning · Maps & geolocation · Apple Pay / in-app payments · Image picking & compression · WebView · Deep links
 
 **ML on device:** Google ML Kit · TensorFlow Lite (LiteRT)
 
 **Release & quality:** Firebase · Sentry · Shorebird code push · Flavors (dev / pre-prod / prod) · Localization (l10n)
+
+**Domain experience:**
+
+| Domain | What I built | Projects |
+|---|---|---|
+| 💳 Fintech & banking | Payments and transfers, QR payments, cards, bills and taxes, secure sign-in | MBANK, MAgent, MPulse |
+| 📈 Investments | Brokerage app: stocks on global exchanges, crypto trading, single sign-on with the bank | MInvest |
+| 🛒 Marketplace | Seller tools: product catalog, photo upload and compression, AI-generated product images | MSeller |
+| 🛴 Mobility | Scooter sharing: map with nearby scooters, QR-code unlock, pay-per-ride | JorGo |
+| 🏔 Travel & booking | Ski passes and activities booking, Apple Pay, live resort info and webcams | Shymbulak, Oi-Qaragai |
+| 👥 HR & workforce | Shifts, time tracking, tasks, on-device face verification for attendance | APeople |
+| 💼 Gig economy | Part-time job search: jobs on a map, flexible shifts, payouts | JumisGo |
 
 **Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
