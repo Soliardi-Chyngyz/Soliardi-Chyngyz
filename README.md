@@ -6,7 +6,7 @@
 
 ### 🧑‍💻 About me
 
-- **5 years** of commercial **Flutter** development, working as the **lead mobile developer** on fintech, marketplace, HR and travel apps used by millions of people in Kyrgyzstan and Kazakhstan.
+- **5 years** of commercial **Flutter** development, working as the **lead mobile developer** on fintech, marketplace, HR, travel and mobility apps used by millions of people in Kyrgyzstan and Kazakhstan.
 - I started with native **Android** (Java, Kotlin), so I'm comfortable going down to the platform level when Flutter isn't enough.
 - I like extracting reusable code into packages: on-device ML, native haptics, small utility libraries.
 - I care about clean architecture, readable code, and smooth releases on both stores.
@@ -62,6 +62,7 @@ I was the lead mobile developer on these apps. The code is the clients' property
 | **[JumisGo](https://jumisgo.kz/app.html)** | Platform in Kazakhstan for finding temporary and part-time work: jobs on a map, flexible shifts, weekly payouts. |
 | **Shymbulak Mountain Resort** | App for the Shymbulak ski resort near Almaty: ski passes and bookings, live slope status, webcams, snow and weather. |
 | **[Oi-Qaragai Mountain Resort](https://apps.apple.com/us/app/id6446198193)** | App for the Oi-Qaragai mountain resort: real-time resort info, buying passes and activities in a few taps, Apple Pay. |
+| **[JorGo](https://apps.apple.com/kz/app/jorgo/id1502396452)** | Electric scooter sharing in Kazakhstan: find a scooter on the map, unlock it with a QR code, pay per ride. |
 
 ### ⭐ Things I've built
 
