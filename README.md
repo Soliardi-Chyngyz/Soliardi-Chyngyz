@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Chyngyz 👋</h1>
-<p align="center"><b>Flutter developer at MDigital</b> · Bishkek, Kyrgyzstan</p>
+<p align="center"><b>Lead Mobile Developer (Flutter) at MDigital</b> · Bishkek, Kyrgyzstan</p>
 <p align="center">I build production mobile apps for Android and iOS with Flutter, from architecture to release.</p>
 
 ---
 
 ### 🧑‍💻 About me
 
-- **5 years** of commercial **Flutter** development; I currently build and maintain production apps at **MDigital**.
+- **5 years** of commercial **Flutter** development, working as the **lead mobile developer** on fintech, marketplace, HR and travel apps used by millions of people in Kyrgyzstan and Kazakhstan.
 - I started with native **Android** (Java, Kotlin), so I'm comfortable going down to the platform level when Flutter isn't enough.
 - I like extracting reusable code into packages: on-device ML, native haptics, small utility libraries.
 - I care about clean architecture, readable code, and smooth releases on both stores.
@@ -40,13 +40,36 @@
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
-### ⭐ Featured work
+### 🚀 Projects
 
-| Project | What it is |
+I was the lead mobile developer on these apps. The code is the clients' property, so this section only lists the products.
+
+**MBANK ecosystem** (fintech, Kyrgyzstan)
+
+| App | What it is |
 |---|---|
-| **[face-verification-showcase](https://github.com/Soliardi-Chyngyz/face-verification-showcase)** | Face verification that runs entirely on the device, built for a commercial attendance app: ML Kit quality gate → 5-point alignment → MobileFaceNet (TFLite) → cosine similarity. The source code is private; the repo explains the architecture and the problems I solved. |
-| **[pull_end_haptics](https://github.com/Soliardi-Chyngyz/pull_end_haptics)** | Flutter plugin: haptic feedback that gets stronger as the user pulls past the end of a paginated list, as in Instagram. Native Android and iOS code, an example app, tests, MIT. |
-| **[live_search](https://github.com/Soliardi-Chyngyz/live_search)** | A reusable searchable bottom-sheet picker for Flutter forms. |
+| **[MBANK](https://apps.apple.com/kg/app/id922922121)** | One of the largest mobile banks in Kyrgyzstan, with 7M+ installs on Google Play: payments and transfers, QR payments, one-tap MPay, cards, taxes and utilities. |
+| **[MInvest](https://apps.apple.com/kg/app/id6504825066)** | Kyrgyzstan's first digital broker inside the MBANK ecosystem: stocks on NYSE and NASDAQ, crypto trading, sign-in with MBANK ID. |
+| **[MSeller](https://play.google.com/store/apps/details?id=kg.mseller.app)** | App for sellers on MBANK's marketplace: product catalog and content management from a phone, including AI-generated product photos. |
+| **MAgent** | App for MBANK's agent network. |
+| **MPulse** | Internal app in the MBANK ecosystem. |
+
+**Other products**
+
+| App | What it is |
+|---|---|
+| **[APeople](https://play.google.com/store/apps/details?id=kg.apeople.app)** | Workforce app for employees: shift planning, time tracking, tasks and results. It includes my [on-device face verification](https://github.com/Soliardi-Chyngyz/face-verification-showcase) for attendance. |
+| **[JumisGo](https://jumisgo.kz/app.html)** | Platform in Kazakhstan for finding temporary and part-time work: jobs on a map, flexible shifts, weekly payouts. |
+| **Shymbulak Mountain Resort** | App for the Shymbulak ski resort near Almaty: ski passes and bookings, live slope status, webcams, snow and weather. |
+| **[Oi-Qaragai Mountain Resort](https://apps.apple.com/us/app/id6446198193)** | App for the Oi-Qaragai mountain resort: real-time resort info, buying passes and activities in a few taps, Apple Pay. |
+
+### ⭐ Things I've built
+
+| Feature | Details |
+|---|---|
+| **On-device face verification** | Face check for attendance that runs entirely on the phone: ML Kit quality gate → 5-point alignment → MobileFaceNet (TFLite) → cosine similarity. [Architecture write-up →](https://github.com/Soliardi-Chyngyz/face-verification-showcase) |
+| **Pull-end haptics** | Haptic feedback that gets stronger as the user pulls past the end of a paginated list, as in Instagram. A Flutter plugin with native Kotlin and Swift code. [pull_end_haptics →](https://github.com/Soliardi-Chyngyz/pull_end_haptics) |
+| **Searchable picker** | A reusable searchable bottom-sheet picker for long lists in forms. [live_search →](https://github.com/Soliardi-Chyngyz/live_search) |
 
 ### 📦 Open-source utility packages
 
